@@ -24,14 +24,14 @@ const functionName =(()=>{})= {}  // arrow
 <img src="https://velog.velcdn.com/images/skyu_dev/post/a272fa4d-544f-439f-867e-8a20dc073f8e/image.png" width="1000px" />
 
 
-### 3️⃣ PR/merge 이름
+## 3️⃣ PR/merge 이름
 - Pull Request 컨벤션
    - PR 내용은 템플릿 따르기 (`.github` 폴더에서 템플릿 생성)
    - PR 제목은 필요 시마다 양식 제공 예정 (@수진(임)님이 지정)
 - Merge 메시지
   - merge 제목은 필요 시마다 양식 제공 예정 (@수진(임)님이 지정)
 
-### 4️⃣ merge 기준
+## 4️⃣ merge 기준
   - 2인 이상 approve 시
   - review conversation이 모두 해결된 경우
   - 자신이 올린 pr은 스스로 merge
