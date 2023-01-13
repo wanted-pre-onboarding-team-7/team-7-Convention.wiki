@@ -18,7 +18,6 @@
 ## 2️⃣ git branch 전략
 - 각자의 ID값의 브랜치 생성 => `develop` 브랜치로 pr 보내기 => pr close 하기 
 - Best Practice 토론후 => `develop` 브랜치로 pr 후 merge
-<img src="https://velog.velcdn.com/images/skyu_dev/post/a272fa4d-544f-439f-867e-8a20dc073f8e/image.png" width="1000px" />
 
 ### merge 기준
   - review conversation이 모두 해결된 경우
