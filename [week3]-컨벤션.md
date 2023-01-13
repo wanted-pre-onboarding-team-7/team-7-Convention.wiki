@@ -1,5 +1,5 @@
 > 기본적으로 공통 컨벤션을 따른 후 3주차 과제에 맞는 별도의 컨벤션입니다.
-[공통 컨벤션]()
+[공통 컨벤션](https://github.com/wanted-pre-onboarding-team-7/team-7-Convention-/wiki)
 
 ## 1️⃣ 파일 및 코드작성
 
